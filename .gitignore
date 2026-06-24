@@ -1,2 +1,20 @@
 mypackage.egg-info
 mypackage/__pycache__
+# Ignore Python build artifacts
+mypackage.egg-info/
+mypackage/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+env/
+venv/
+.venv/
+
+# Ignore editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
